@@ -1,12 +1,11 @@
 import Image from "next/image";
-import Link from "next/link";
 
 export default function Home() {
   return (
     <section className="container flex flex-col md:flex-row items-center justify-between gap-10 px-6 md:px-16 py-16">
       {/* Left Container */}
       <div className="w-full md:w-1/2 space-y-6">
-        <h1 className="font-quicksand text-4xl md:text-5xl font-bold text-gray-900">
+        <h1 className="text-4xl md:text-5xl font-bold text-gray-900">
           Your Main Heading Goes Here
         </h1>
 
@@ -15,9 +14,9 @@ export default function Home() {
           in a few sentences.
         </p>
 
-        <Link href="/get-started" className="font-quicksand bg-blue-600 hover:bg-blue-700 text-white px-7 py-3 rounded-lg transition duration-300">
+        <button className="bg-blue-600 hover:bg-blue-700 text-white px-7 py-3 rounded-lg transition duration-300">
           Get Started
-        </Link>
+        </button>
       </div>
 
       {/* Right Container */}
@@ -27,7 +26,7 @@ export default function Home() {
           alt="Hero image"
           width={600}
           height={450}
-          className="w-full h-auto object-cover rounded-xl"
+          className="w-full h-auto object-cover rounded-xl" loading="eager"
         />
       </div>
     </section>
