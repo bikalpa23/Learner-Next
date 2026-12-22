@@ -30,8 +30,8 @@ const FooterLinks = [
 
 export default function Footer() {
   return (
-    <footer className="border-t border-gray-200 bg-white">
-      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-4 py-12 sm:grid-cols-2 sm:px-6 lg:grid-cols-4 lg:px-8">
+    <footer className="container border-t border-gray-200 bg-white">
+      <div className="grid max-w-7xl grid-cols-1 gap-10 py-12 sm:grid-cols-2 lg:grid-cols-4">
         {/* Brand Logo */}
         <div>
           <Link href="/" className="flex items-center gap-2">
