@@ -17,7 +17,7 @@ export default function Header() {
             M
           </div>
 
-          <span className="text-2xl font-bold tracking-tight text-gray-900">
+          <span className="font-quicksand text-2xl font-bold tracking-tight text-gray-900">
             MyBrand<span className="text-blue-600">.</span>
           </span>
         </Link>
@@ -28,7 +28,7 @@ export default function Header() {
             <Link
               key={link.name}
               href={link.href}
-              className="text-sm font-medium text-gray-600 transition-colors hover:text-blue-600"
+              className=" font-quicksand text-sm font-bold text-gray-600 transition-colors hover:text-blue-600"
             >
               {link.name}
             </Link>
@@ -38,7 +38,7 @@ export default function Header() {
         {/* Get Started Button */}
         <Link
           href="/contact"
-          className="hidden rounded-lg bg-blue-600 px-5 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:bg-blue-700 hover:shadow-md md:inline-flex"
+          className=" font-quicksand hidden rounded-lg bg-blue-600 px-5 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:bg-blue-700 hover:shadow-md md:inline-flex"
         >
           Get Started →
         </Link>
