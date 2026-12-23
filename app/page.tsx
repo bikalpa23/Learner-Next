@@ -119,7 +119,7 @@ export default function Home() {
 
                 <Link
                   href="/services"
-                  className="font-quicksand font-semibold text-blue-600 hover:text-blue-800 transition duration-300 group-hover:text-red-600"
+                  className="font-quicksand font-semibold text-blue-600 hover:text-blue-800 transition duration-300"
                 >
                   Learn More →
                 </Link>
