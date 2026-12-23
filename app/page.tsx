@@ -8,6 +8,7 @@ const services = [
     title: "Web Development",
     description:
       "We build responsive and high-performance websites tailored to your business needs.",
+    linkHoverColor: "group-hover:text-red-600",
   },
   {
     id: 2,
@@ -15,6 +16,7 @@ const services = [
     title: "Mobile App Development",
     description:
       "Our team creates user-friendly mobile applications for both iOS and Android platforms.",
+    linkHoverColor: "group-hover:text-green-500",
   },
   {
     id: 3,
@@ -105,7 +107,7 @@ export default function Home() {
             {services.map((service) => (
               <div
                 key={service.id}
-                className="group bg-white border border-gray-200 rounded-xl p-8 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl"
+                className="group bg-white border border-gray-200 rounded-xl p-8 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl cursor-pointer"
               >
                 <div className="text-4xl mb-6">{service.icon}</div>
 
@@ -119,7 +121,7 @@ export default function Home() {
 
                 <Link
                   href="/services"
-                  className="font-quicksand font-semibold text-blue-600 hover:text-blue-800 transition duration-300"
+                  className={`font-quicksand font-semibold text-blue-600 transition duration-300 ${service.linkHoverColor}`}
                 >
                   Learn More →
                 </Link>
