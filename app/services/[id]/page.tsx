@@ -5,7 +5,6 @@ type Props = {
 };
 
 export default async function ServiceDetails({ params }: Props) {
-  // Get the id here
   const { id } = await params;
 
   return (
