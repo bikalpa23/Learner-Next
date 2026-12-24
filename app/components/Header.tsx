@@ -1,6 +1,13 @@
-import Link from "next/link";
+"use client";
 
-export default function Header() {
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { Suspense } from "react"
+
+
+function HeaderContent() {
+  const pathname = usePathname();
+
   const navLinks = [
     { name: "Home", href: "/" },
     { name: "About", href: "/about" },
@@ -28,7 +35,11 @@ export default function Header() {
             <Link
               key={link.name}
               href={link.href}
-              className=" font-quicksand text-sm font-bold text-gray-600 transition-colors hover:text-blue-600"
+              className={`font-quicksand text-sm font-bold transition-colors ${
+                pathname === link.href
+                  ? "text-blue-600"
+                  : "text-black hover:text-blue-600"
+              }`}
             >
               {link.name}
             </Link>
@@ -44,5 +55,13 @@ export default function Header() {
         </Link>
       </div>
     </header>
+  );
+}
+
+export default function Header() {
+  return (
+    <Suspense fallback={<div className="h-[72px]" />}>
+      <HeaderContent />
+    </Suspense>
   );
 }
